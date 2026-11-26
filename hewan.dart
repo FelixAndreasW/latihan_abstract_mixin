@@ -5,7 +5,5 @@ abstract class Hewan {
 
   Hewan({this.jenis, this.berat});
 
-  cetakinfo(){
-    print('');
-  }
+  cetakinfo(){}
 }
